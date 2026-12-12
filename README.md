@@ -1,5 +1,10 @@
 # Backend · Sistema de Recomendação de Imóveis
 
+## 🌐 Deploy Oficial em Produção
+- *API Online (Render):* [https://onrender.com](https://backend-sistema-de-recomendacao-de.onrender.com/)
+- *Documentação Interativa (Swagger):* https://backend-sistema-de-recomendacao-de.onrender.com/docs/
+- *Aplicação Web Conectada (Vercel):* [https://vercel.app](https://sistema-de-recomendacao-de-imoveis.vercel.app
+
 API REST em **Node.js (JavaScript, ESM) + Express 5 + Prisma 7 + PostgreSQL (Neon)** que substitui o `localStorage` do front-end (`Elizabeth Front/sistema-recomendacao-imoveis`).
 
 Perfis: **cliente** (busca com % de compatibilidade e conversa com o corretor), **corretor** (gerencia imóveis e responde) e **adm** (gerencia contas; login vem do `.env`).
